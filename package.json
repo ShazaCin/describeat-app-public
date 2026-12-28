@@ -30,7 +30,7 @@
     "dexie": "^4.4.7",
     "firebase": "^13.5.1",
     "framer-motion": "^15.0.3",
-    "lucide-react": "^1.94.0",
+    "lucide-react": "^1.96.0",
     "mp3-mediarecorder": "^4.0.5",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
@@ -38,7 +38,7 @@
     "react-router-dom": "^7.18.8",
     "tailwind-merge": "^3.7.3",
     "vite-plugin-pwa": "^1.2.0",
-    "zustand": "^5.1.0"
+    "zustand": "^5.1.1"
   },
   "devDependencies": {
     "@playwright/test": "^1.66.1",
@@ -47,13 +47,13 @@
     "@testing-library/react": "^16.3.3",
     "@testing-library/user-event": "^14.6.15",
     "@types/node": "^26.6.12",
-    "@vitejs/plugin-react": "^6.3.1",
+    "@vitejs/plugin-react": "^6.4.0",
     "autoprefixer": "^10.7.1",
     "jsdom": "^31.3.0",
     "postcss": "^8.5.35",
     "tailwindcss": "^4.1.18",
     "typescript": "~7.1.2",
-    "vite": "^8.4.4",
+    "vite": "^8.4.6",
     "vitest": "^5.1.2",
     "workbox-cacheable-response": "^7.4.0",
     "workbox-expiration": "^7.4.0",
